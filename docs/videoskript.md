@@ -9,7 +9,7 @@ Bildschirmaufnahme mit Stimme, ca. 200 Wörter (ca. 80 Sekunden), Du-Form.
 | 0:25–0:42 | Limits- und Zeitfenster-Ansicht | „Die Limits sind vorgegeben. Das Tool startet klein und steigert die Aktivität Schritt für Schritt. Es läuft in festen Zeitfenstern, nicht in einem großen Schub. Das schützt dein Konto. Garantieren kann das niemand, deshalb besprechen wir es in der Demo offen." |
 | 0:42–0:58 | Antworten-Ansicht, eine Antwort öffnen | „Antworten landen an einem Ort. Wenn jemand ‚Ja' schreibt, siehst du es sofort und übernimmst das Gespräch selbst. Dein Aufwand ist: Antworten lesen und nachsteuern." |
 | 0:58–1:10 | Protokoll und Not-Aus | „Jede Änderung steht im Protokoll, mit Vorher und Nachher. Und mit dem Not-Aus pausierst du ein Konto oder stoppst alles, jederzeit." |
-| 1:10–1:20 | Seite outreach.orthxbizai.com, Button „Demo-Termin buchen" | „Wenn du es dir mit deiner eigenen Zielgruppe ansehen willst: Buch dir eine Demo, 20 Minuten. Danach kannst du sieben Tage kostenlos testen. Den Link findest du unter dem Video." |
+| 1:10–1:20 | Seite outreach.orthxbizai.com, Button „Demo-Termin buchen" | „Wenn du es dir mit deiner eigenen Zielgruppe ansehen willst: Buch dir eine Demo, 15 oder 30 Minuten. Danach kannst du sieben Tage kostenlos testen. Den Link findest du unter dem Video." |
 
 ## Hinweise zur Aufnahme
 - Werkzeug: Mac: QuickTime oder Cmd+Shift+5. Windows: Xbox Game Bar (Win+G). Beliebig: OBS Studio oder Loom.
