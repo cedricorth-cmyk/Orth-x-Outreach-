@@ -83,6 +83,8 @@
       out.textContent = tpl.value.replace(/\{\{\s*(\w+)\s*\}\}/g, (m, k) => (k in map ? map[k] : m));
     };
     chips.forEach((c) => c.addEventListener('click', () => { chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c))); cur = c; render(); }));
+    const steps = $$('.stepbtn', demo);
+    steps.forEach((s) => s.addEventListener('click', () => { steps.forEach((x) => x.setAttribute('aria-pressed', String(x === s))); tpl.value = s.dataset.t; render(); }));
     tpl.addEventListener('input', render);
     blk.addEventListener('change', () => { render(); toast(blk.checked ? 'Lead gesperrt (Demo).' : 'Sperre aufgehoben (Demo).', blk.checked ? 'warn' : 'ok'); });
     render();

@@ -65,6 +65,11 @@ summary{cursor:pointer;font-weight:600;padding:.6rem 0}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
 .chip{font:inherit;cursor:pointer;color:var(--accent);background:transparent;border:2px solid var(--accent);border-radius:2rem;padding:.35rem .9rem}
 .chip[aria-pressed=true]{background:var(--accent);color:var(--on-accent,#fff)}
+.stepbtn{font:inherit;cursor:pointer;color:var(--accent);background:transparent;border:2px solid var(--accent);border-radius:.5rem;padding:.4rem .9rem}
+.stepbtn[aria-pressed=true]{background:var(--accent);color:var(--on-accent,#fff)}
+.stepbtn:focus-visible{outline:3px solid #4cc9f0;outline-offset:2px}
+.quote+.quote{margin-top:.8rem}
+.quote .qh{display:block;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
 .msg{background:var(--bg,#fff);border:1px dashed var(--line);border-radius:.6rem;padding:.8rem 1rem;min-height:3rem;color:inherit!important}
 .msg.blocked{border-color:#fb7185;color:#b4233a!important}
 .ramp{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
