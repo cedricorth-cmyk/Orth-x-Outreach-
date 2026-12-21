@@ -158,7 +158,11 @@ html{-webkit-text-size-adjust:100%}
 .nav-cta{margin:0;padding:.45rem 1rem;font-size:.95rem;background:#4cc9f0;color:#06121f}
 .steps h3{margin:0}
 @media (max-width:46rem){
-  .nav-cta{display:none}
+  .nav-cta{display:none} /* die feste Leiste unten übernimmt den Demo-Knopf */
+  /* Kopf in einer Zeile: Logo, Menü, Design-Schalter */
+  .brand{font-size:1rem;gap:.45rem}
+  .menu{padding:0 .65rem}
+  @media (max-width:22rem){.menu{width:2.75rem;padding:0;justify-content:center}.menu span:not(.menu-ic){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
   .hero-funnel{padding:2.4rem 0 2.2rem}
   .hero-sub{font-size:1.05rem}
   .eyebrow{margin-top:2rem}

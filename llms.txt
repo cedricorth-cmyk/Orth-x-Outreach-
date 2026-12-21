@@ -13,6 +13,13 @@
 - [Blog](https://outreach.orthxbizai.com/blog.html): Praxiswissen zu LinkedIn-Outreach
 - [Kontakt](https://outreach.orthxbizai.com/kontakt.html): Demo anfragen
 
+## Grenzen und Konditionen
+- Test: 7 Tage kostenloser Probezugang nach einer Demo. Die Konditionen der anschließenden Nutzung werden in der Demo besprochen.
+- Keine Garantie für dein Konto: Automatisierung kann gegen die Nutzungsbedingungen von LinkedIn verstoßen. Vorgegebene Limits senken das Risiko nicht auf null.
+- Keine frei hochgedrehten Mengen: Die Limits sind vorgegeben und wachsen nur schrittweise. Für Massenversand ist das Tool nicht gedacht.
+- Keine Zusage über Abschlüsse: Ob aus Kontakten Aufträge werden, hängt von Angebot, Zielgruppe und Texten ab.
+- Keine rechtliche Prüfung: Ob du Personen anschreiben darfst und welche Informationspflichten du hast, klärst du selbst.
+
 ## Optional
 - [Artikel: LinkedIn-Outreach sicher steuern: 6 Regeln für B2B-Teams](https://outreach.orthxbizai.com/blog/linkedin-outreach-sicher-steuern.html): Sechs praktische Regeln für LinkedIn-Outreach: Limits, Zeitfenster, Sperrliste, Personalisierung, Auswertung und Protokoll.
 - [Artikel: Erste Nachricht nach der Vernetzung: 4 Vorlagen für B2B](https://outreach.orthxbizai.com/blog/erste-nachricht-nach-der-vernetzung.html): So schreibst du die erste Nachricht nach einer angenommenen Vernetzung: vier Vorlagen mit Platzhaltern, typische Fehler und eine Checkliste.
