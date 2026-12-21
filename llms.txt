@@ -13,6 +13,17 @@
 - [Blog](https://outreach.orthxbizai.com/blog.html): Praxiswissen zu LinkedIn-Outreach
 - [Kontakt](https://outreach.orthxbizai.com/kontakt.html): Demo anfragen
 
+## Funktionen einer Kampagne
+- Besuchen und Folgen: Profile aus deiner Zielgruppe besuchen und ihnen folgen.
+- Vernetzen: Vernetzungsanfragen an passende Personen senden.
+- Profilbesucher vernetzen: Wer dein Profil besucht hat, bekommt eine Vernetzungsanfrage.
+- Nachrichten bis Stufe 7: Nach der Annahme schreiben und in bis zu sieben Stufen nachfassen. Wer geantwortet hat, bekommt kein Follow-up mehr.
+- InMail an offene Profile: Personen mit offenem Profil auch ohne Vernetzung anschreiben. Ob das geht, hängt von deinem LinkedIn-Abo ab.
+- Einladungen zurückziehen: Anfragen, die lange offen sind, wieder zurückziehen.
+- Beiträge liken: Beiträge von Kontakten mit „Gefällt mir“ markieren.
+- Unternehmensseiten: Unternehmensseiten folgen und deren Beiträge liken.
+- Zur Firmenseite einladen: Passende Kontakte zu deiner eigenen LinkedIn-Firmenseite einladen.
+
 ## Grenzen und Konditionen
 - Test: 7 Tage kostenloser Probezugang nach einer Demo. Die Konditionen der anschließenden Nutzung werden in der Demo besprochen.
 - Keine Garantie für dein Konto: Automatisierung kann gegen die Nutzungsbedingungen von LinkedIn verstoßen. Vorgegebene Limits senken das Risiko nicht auf null.
