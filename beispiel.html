@@ -44,12 +44,12 @@
 <h2>Platzhalter live testen</h2>
 <p class="small">Wähle einen Beispiel-Lead und ändere den Text. Platzhalter stehen in doppelten geschweiften Klammern.</p>
 <div class="chips" role="group" aria-label="Beispiel-Lead wählen">
-<button type="button" class="chip" aria-pressed="true" data-v="Anna" data-p="Vertriebsleiterin" data-f="Muster GmbH" data-b="Maschinenbau">Anna · Muster GmbH</button>
-<button type="button" class="chip" aria-pressed="false" data-v="Ben" data-p="Geschäftsführer" data-f="Probe Agentur" data-b="Marketing">Ben · Probe Agentur</button>
-<button type="button" class="chip" aria-pressed="false" data-v="Clara" data-p="Head of Sales" data-f="Test Software AG" data-b="Software">Clara · Test Software AG</button>
+<button type="button" class="chip" aria-pressed="true" data-v="Anna" data-p="Produktionsleiterin" data-f="Muster Food GmbH" data-b="Lebensmittelproduktion">Anna · Muster Food GmbH</button>
+<button type="button" class="chip" aria-pressed="false" data-v="Ben" data-p="Einkaufsleiter" data-f="Probe Zulieferer GmbH" data-b="Automobilzulieferung">Ben · Probe Zulieferer GmbH</button>
+<button type="button" class="chip" aria-pressed="false" data-v="Clara" data-p="Leiterin Instandhaltung" data-f="Test Logistik AG" data-b="Intralogistik">Clara · Test Logistik AG</button>
 </div>
 <label for="tpl">Text mit Platzhaltern</label>
-<textarea id="tpl" rows="4" maxlength="300">Hallo {{vorname}}, als {{position}} bei {{firma}} kennst du die Branche {{branche}} sehr gut. Ich würde mich gern mit dir vernetzen und Erfahrungen austauschen.</textarea>
+<textarea id="tpl" rows="4" maxlength="300">Hallo {{vorname}}, als {{position}} bei {{firma}} beschäftigst du dich sicher mit Themen rund um {{branche}}. Ich würde mich gern mit dir vernetzen und Erfahrungen austauschen.</textarea>
 <p class="small"><span id="cnt">0</span> von 300 Zeichen</p>
 <label class="check"><input type="checkbox" id="blk"> Dieser Lead steht auf der Sperrliste</label>
 <h3>Vorschau</h3>
@@ -61,7 +61,7 @@
 <h2>Beispiel-Auswertung (fiktiv)</h2>
 <table><caption class="small">Erfundene Zahlen zur Veranschaulichung</caption>
 <thead><tr><th scope="col">Kampagne</th><th scope="col">Kontakte</th><th scope="col">Antworten</th></tr></thead>
-<tbody><tr><th scope="row">Maschinenbau Q1</th><td>120</td><td>18</td></tr><tr><th scope="row">Agenturen DACH</th><td>80</td><td>9</td></tr><tr><th scope="row">Software Mittelstand</th><td>60</td><td>11</td></tr></tbody></table>
+<tbody><tr><th scope="row">Fertigung Q1</th><td>120</td><td>18</td></tr><tr><th scope="row">Agenturen DACH</th><td>80</td><td>9</td></tr><tr><th scope="row">Software Mittelstand</th><td>60</td><td>11</td></tr></tbody></table>
 <p><a class="btn" href="/kontakt.html">Demo anfragen</a> <a class="btn ghost" href="/ablauf.html">Zum Ablauf</a></p>
 </section>
 <section class="cta-band" aria-labelledby="cta-t">
