@@ -164,7 +164,9 @@ html{-webkit-text-size-adjust:100%}
   .eyebrow{margin-top:2rem}
   .cta-band{padding:2.2rem 0}
 }
-.pain,.benefit,.persona{grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
+.pain,.benefit,.persona{grid-template-columns:repeat(2,1fr)}
+@media (min-width:1000px){.pain,.benefit,.persona{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:560px){.pain,.benefit,.persona{grid-template-columns:1fr}}
 
 /* Funnel v2 */
 .hero-grid{display:grid;gap:2rem;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center}
